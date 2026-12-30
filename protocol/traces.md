@@ -1,0 +1,9 @@
+# Integrity of the recorded trajectories
+
+These secondary checks complement the [paired estimates](measurement.md) without changing the [primary decision](prediction.md). See [traces.py](../code/traces.py) and [hardware.py](../code/hardware.py).
+
+- Check each block against its ledger, event count, times and unique accepted attempt. Retain information on other attempt directories. Summarize load and count blocks with unusual `pmset` output. Readings before and after a block cannot establish temperature throughout the block. Pilot and series memory refer to active MLX allocations and exclude free allocator buffers.
+- Compare output IDs and complete step records excluding time. When H and S offer the same IDs, normalize their source labels. Preserve candidate IDs, target choices, actual lengths and widths. Compare S with D on anchor mismatch. For R count offered and accepted EOS tokens, differences between its first correction and D or AR, and any changes in final IDs. Equal outputs do not prove that hidden cache values coincide.
+- Combine both repeats of each BFCL task and stratify by the prespecified equality of H and S. For graphs and SQL also report the subset with agreement of D, S and R anchors and immediate rejection of R in both repeats. Exclude incomplete pairs from this extra subset only. Reuse the paired component draws, skip empty draws and record their number. An interval containing zero cannot establish equivalence.
+- For each changed output, record method, task, repeat, first differing one-based index, its step in each trial and outcomes. The diagnostic table omits request text. Two missing action hashes do not count as equal actions.
+- Illustrate step lengths for every method using graph instance 00 in each format and the first SQL pair. These prespecified examples cannot establish event frequency.
