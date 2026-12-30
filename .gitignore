@@ -1,0 +1,25 @@
+# Rebuild locally. Never publish prompts, answers, weights or run artifacts.
+/data/
+/prep/
+/raw/
+/derived/
+/output/
+/replay*/
+/cache/
+/weights/
+/artifacts/
+/tool.json
+/selected.json
+*.safetensors
+*.jsonl
+*.jsonl.gz
+*.part
+*.log
+.env
+.env.*
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
