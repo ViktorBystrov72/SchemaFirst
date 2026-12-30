@@ -1,0 +1,6 @@
+# Optional CPU tokenizer path, CPython 3.12. No model backend required.
+-r requirements-cpu.txt
+transformers==5.27.0
+huggingface-hub==2.5.0
+safetensors==0.8.0
+jinja2==3.1.6
