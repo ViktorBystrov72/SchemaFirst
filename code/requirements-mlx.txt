@@ -1,0 +1,11 @@
+# Acquisition only. Apple silicon, Python 3.12.13.
+numpy==2.5.5
+mlx==0.32.5
+mlx-metal==0.32.5
+mlx-lm==0.32.2
+transformers==5.27.0
+jinja2==3.1.6
+tokenizers==0.23.3
+huggingface-hub==2.5.0
+safetensors==0.8.0
+dflash @ https://codeload.github.com/z-lab/dflash/zip/1a3834c3bcadca24a3b996ef102ec8dd957514a0#sha256=9d857893a100f5bcf3576498365ec3d2eaaef77672e217be2866a0cfe98514fd
